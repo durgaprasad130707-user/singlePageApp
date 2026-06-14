@@ -1,0 +1,2 @@
+# singlePageApp
+my inform
